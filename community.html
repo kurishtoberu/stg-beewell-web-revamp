@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<script src="./support.js"></script>
+<style id="revamp-patches">.asset-pending{display:flex;align-items:center;justify-content:center;min-height:180px;border:2px dashed rgba(10,95,89,.3);border-radius:24px;padding:24px;text-align:center;background:#e6f6f4;color:#0a5f59;font:500 15px/1.5 Poppins,sans-serif}.gallery-placeholder{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;margin-top:44px}.gallery-placeholder .asset-pending{min-height:220px}.pill-cta{display:inline-block;background:#fcc208;color:#0a5f59;border-radius:999px;padding:18px 30px;font:600 16px Poppins,sans-serif;text-decoration:none}.pending-link{cursor:default;opacity:.75}nav.site-nav a[aria-current="page"]{color:#12a79c!important;border-bottom:3px solid #fcc208;padding-bottom:5px}</style><style id="bw-v43-placeholders">
+/* v4.3: neutral photo placeholders, same brand tokens */
+.bw-photo-unavailable{min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:30px;text-align:center;background:#e6f6f4!important;border:2px dashed #81c7c0;border-radius:28px;color:#0a5f59!important;font-family:Poppins,sans-serif;}
+.bw-photo-unavailable .bw-photo-icon{font-size:42px;line-height:1;opacity:.75}
+.bw-photo-unavailable .bw-photo-title{font-size:18px;font-weight:700;line-height:1.35}
+.bw-photo-unavailable .bw-photo-detail{font-size:14px;opacity:.8}
+.asset-pending{flex-direction:column;gap:8px;background:#e6f6f4!important;border:2px dashed #81c7c0!important;font-size:16px!important}
+@media(max-width:620px){.bw-photo-unavailable{min-height:190px;padding:20px}.bw-photo-unavailable .bw-photo-title{font-size:16px}}
+</style></head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  a { color: #12A79C; text-decoration: none; }
+  a:hover { color: #0E8A81; }
+  * { box-sizing: border-box; }
+  @media (max-width: 720px) {
+    .site-nav-shell { padding: 12px 20px !important; gap: 12px !important; }
+    .site-logo-link { width: auto !important; }
+    .site-nav-shell img { height: 34px !important; }
+    .mobile-menu-toggle { display: none !important; }
+    .mobile-menu-button { display: flex !important; }
+    .site-consultation-link { order: 1; }
+    .mobile-menu-toggle { order: 2; }
+    .mobile-menu-button { order: 3; }
+    .site-nav { order: 4; }
+    .site-nav { display: none !important; position: absolute; top: 100%; left: 20px; right: 20px; flex-direction: column; align-items: stretch; gap: 0 !important; padding: 10px 16px; background: #ffffff; border: 1px solid #E6F6F4; box-shadow: 0 12px 24px rgba(10,95,89,0.12); }
+    .mobile-menu-toggle:checked ~ .site-nav { display: flex !important; }
+    .site-nav a { padding: 12px 0 !important; font-size: 14px !important; }
+    .site-consultation-link { padding: 10px 16px !important; font-size: 14px !important; }
+  }
+  .mobile-menu-toggle, .mobile-menu-button { display: none; }
+  .mobile-menu-button { width: 42px; height: 42px; align-items: center; justify-content: center; flex-direction: column; gap: 4px; border: 1px solid #D4EEEB; border-radius: 8px; background: #ffffff; cursor: pointer; }
+  .mobile-menu-button span { display: block; width: 20px; height: 2px; background: #0A5F59; }
+  .site-nav-shell { position: relative; }
+  .site-nav { order: 1; }
+  .site-consultation-link { order: 2; }
+</style>
+<style id="bw-v42-safe-ux">
+.bw-event-status{display:inline-block;align-self:flex-start;padding:7px 12px;border-radius:999px;font:600 12px/1.35 Poppins,sans-serif;letter-spacing:.05em;text-transform:uppercase;background:#E0F5F1;color:#08665E}
+.bw-event-status--past{background:#E8ECEB;color:#3C5551}
+:where(a,button,input,select,textarea):focus-visible{outline:3px solid #FCC208;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+</style>
+</helmet>
+<div style="font-family:Poppins,system-ui,sans-serif;color:#1E2A29;background:#ffffff;width:100%;overflow-x:hidden;">
+<header style="position:sticky;top:0;z-index:60;background:rgba(255,255,255,0.95);backdrop-filter:blur(10px);border-bottom:1px solid #E6F6F4;">
+<div class="site-nav-shell" style="max-width:1240px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+<a class="site-logo-link" href="index.html" style="display:flex;align-items:center;flex-shrink:0;"><img alt="Bee Well Indonesia — home" src="assets/logo.png" style="display:block;height:40px;width:auto;"/></a>
+
+<input class="mobile-menu-toggle" id="mobile-menu-toggle" type="checkbox"/>
+<label aria-label="Open navigation menu" class="mobile-menu-button" for="mobile-menu-toggle"><span></span><span></span><span></span></label>
+<nav class="site-nav" style="display:flex;align-items:center;gap:28px;flex-wrap:wrap;justify-content:flex-end;">
+<a href="about.html" style="font-size:16px;font-weight:500;color:#1E2A29;" style-hover="color:#12A79C;">About us</a>
+<a href="events.html" style="font-size:16px;font-weight:500;color:#1E2A29;" style-hover="color:#12A79C;">Events</a>
+<a href="partners.html" style="font-size:16px;font-weight:500;color:#1E2A29;" style-hover="color:#12A79C;">Our partners</a>
+<a href="#top" style="font-size:16px;font-weight:600;color:#12A79C;border-bottom:3px solid #FCC208;padding-bottom:3px;">Our community</a>
+</nav>
+</div>
+</header>
+<section id="top" style="position:relative;background:#12A79C;color:#ffffff;border-bottom-left-radius:clamp(60px,10vw,160px);overflow:hidden;">
+<div style="position:absolute;top:40px;right:56px;width:80px;height:80px;opacity:0.2;">
+<div style="position:absolute;left:26px;top:0;width:26px;height:80px;border-radius:13px;background:#ffffff;"></div>
+<div style="position:absolute;top:26px;left:0;height:26px;width:80px;border-radius:13px;background:#ffffff;"></div>
+</div>
+<div style="position:relative;max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,80px) 32px clamp(52px,7vw,88px);display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:clamp(32px,5vw,64px);align-items:center;">
+<div style="display:flex;flex-direction:column;gap:20px;min-width:0;">
+<div style="display:flex;align-items:center;gap:10px;font-size:14px;color:rgba(255,255,255,0.8);">
+<a href="index.html" style="color:rgba(255,255,255,0.8);" style-hover="color:#FCC208;">Home</a>
+<span>/</span>
+<span style="color:#ffffff;font-weight:500;">Our community</span>
+</div>
+<h1 style="margin:0;font-size:clamp(34px,6vw,66px);line-height:1.05;font-weight:700;letter-spacing:-0.02em;color:#ffffff;">Our community</h1>
+<p style="margin:0;font-size:clamp(17px,2vw,21px);line-height:1.55;color:rgba(255,255,255,0.92);max-width:52ch;text-wrap:pretty;">Be part of a thriving network where parents, educators, and school communities collaborate, learn, and champion well-being every single day.</p>
+<a href="#join" style="align-self:flex-start;margin-top:8px;font-size:17px;font-weight:600;color:#0A5F59;background:#FCC208;padding:18px 32px;border-radius:999px;" style-hover="background:#ffffff;color:#0A5F59;">Join the community</a>
+</div>
+<div style="min-width:0;height:clamp(260px,36vw,380px);border-radius:200px 200px 32px 200px;background:url('assets/photo-beecon.jpg') center/cover no-repeat;"></div>
+</div>
+</section>
+<section style="max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,96px) 32px;display:flex;flex-direction:column;gap:32px;">
+<h2 style="margin:0;font-size:clamp(28px,4.2vw,42px);font-weight:700;letter-spacing:-0.02em;color:#0A5F59;">Who's in it</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;">
+<div style="background:#F1F2F2;border-radius:32px;padding:clamp(28px,4vw,40px);display:flex;flex-direction:column;gap:14px;">
+<div style="position:relative;width:64px;height:64px;">
+<div style="position:absolute;inset:0;background:#12A79C;border-radius:32px 32px 32px 5px;"></div>
+<div style="position:absolute;top:20px;left:17px;width:10px;height:10px;background:#ffffff;border-radius:50%;"></div>
+<div style="position:absolute;top:20px;left:37px;width:10px;height:10px;background:#ffffff;border-radius:50%;"></div>
+<div style="position:absolute;top:35px;left:21px;width:22px;height:11px;background:#ffffff;border-radius:0 0 22px 22px/0 0 11px 11px;"></div>
+</div>
+<h3 style="margin:0;font-size:24px;font-weight:700;color:#0A5F59;">Parents</h3>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#4C5C5B;">Be an active part of your child’s growth journey. Stay informed on key well-being practices and collaborate with educators to elevate school wellness together.</p>
+</div>
+<div style="background:#F1F2F2;border-radius:32px;padding:clamp(28px,4vw,40px);display:flex;flex-direction:column;gap:14px;">
+<div style="position:relative;width:64px;height:64px;">
+<div style="position:absolute;inset:0;background:#FCC208;border-radius:32px 32px 5px 32px;"></div>
+<div style="position:absolute;top:20px;left:17px;width:10px;height:10px;background:#ffffff;border-radius:50%;"></div>
+<div style="position:absolute;top:20px;left:37px;width:10px;height:10px;background:#ffffff;border-radius:50%;"></div>
+<div style="position:absolute;top:35px;left:21px;width:22px;height:11px;background:#ffffff;border-radius:0 0 22px 22px/0 0 11px 11px;"></div>
+</div>
+<h3 style="margin:0;font-size:24px;font-weight:700;color:#0A5F59;">Educators</h3>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#4C5C5B;">Enrich your professional journey with innovative strategies, well-being insights to help your school thrive.</p>
+</div>
+<div style="background:#F1F2F2;border-radius:32px;padding:clamp(28px,4vw,40px);display:flex;flex-direction:column;gap:14px;">
+<div style="position:relative;width:64px;height:64px;">
+<div style="position:absolute;inset:0;background:#F0544F;border-radius:5px 32px 32px 32px;"></div>
+<div style="position:absolute;top:20px;left:17px;width:10px;height:10px;background:#ffffff;border-radius:50%;"></div>
+<div style="position:absolute;top:20px;left:37px;width:10px;height:10px;background:#ffffff;border-radius:50%;"></div>
+<div style="position:absolute;top:35px;left:21px;width:22px;height:11px;background:#ffffff;border-radius:0 0 22px 22px/0 0 11px 11px;"></div>
+</div>
+<h3 style="margin:0;font-size:24px;font-weight:700;color:#0A5F59;">Partners</h3>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#4C5C5B;">Connect with an inspiring network aligned with your core values, working together toward a shared purpose and transforming school communities.</p>
+</div>
+</div>
+</section>
+
+<section style="max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,96px) 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:clamp(32px,5vw,64px);align-items:center;">
+<div style="display:flex;flex-direction:column;gap:20px;min-width:0;">
+<h2 style="margin:0;font-size:clamp(28px,4.2vw,42px);font-weight:700;letter-spacing:-0.02em;color:#0A5F59;">What members get</h2>
+<div style="display:flex;flex-direction:column;">
+<div style="padding:20px 0;border-top:1px solid #E6F6F4;font-size:18px;color:#1E2A29;">Priority seats for all workshops, webinars, and interactive sessions.</div>
+<div style="padding:20px 0;border-top:1px solid #E6F6F4;font-size:18px;color:#1E2A29;">Full access to past session recordings, slides, and event archives.</div>
+<div style="padding:20px 0;border-top:1px solid #E6F6F4;font-size:18px;color:#1E2A29;">Dedicated spaces for educators, counsellors, and partners to share insights.</div>
+<div style="padding:20px 0;border-top:1px solid #E6F6F4;border-bottom:1px solid #E6F6F4;font-size:18px;color:#1E2A29;">Ready-to-use resources tailored for both classroom and home.</div>
+</div>
+
+</div>
+<div style="min-width:0;height:clamp(260px,36vw,360px);border-radius:160px 32px 160px 32px;background:url('assets/photo-team.jpeg') center/cover no-repeat;"></div>
+</section>
+<section id="join" style="position:relative;background:#12A79C;color:#ffffff;border-top-left-radius:clamp(60px,10vw,160px);overflow:hidden;">
+<div style="position:absolute;bottom:-80px;right:-40px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,0.07);"></div>
+<div style="position:relative;max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,96px) 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(28px,4vw,56px);align-items:center;">
+<div style="display:flex;flex-direction:column;gap:12px;">
+<h2 style="margin:0;font-size:clamp(28px,4vw,44px);line-height:1.15;font-weight:700;letter-spacing:-0.02em;color:#ffffff;">Join the community</h2>
+<p style="margin:0;font-size:18px;line-height:1.6;color:rgba(255,255,255,0.9);">Ready to grow together? Join our friendly WhatsApp community to get real-time updates, expert tips, and instant access to new events!</p>
+</div>
+<!-- TODO: Add official WhatsApp Group URL to the Join the Hive button --><div style="display:flex;gap:10px;flex-wrap:wrap;"><a class="pill-cta" href="404.html?from=whatsapp">Join the Hive 🐝</a></div>
+</div>
+</section>
+<footer style="background:#0A5F59;color:rgba(255,255,255,0.82);">
+<div style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,72px) 32px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:clamp(28px,4vw,48px);">
+<div style="display:flex;flex-direction:column;gap:18px;">
+<a href="index.html" style="display:flex;align-items:center;background:#ffffff;border-radius:14px;padding:10px 14px;align-self:flex-start;"><img alt="Bee Well Indonesia — home" src="assets/logo.png" style="display:block;height:32px;width:auto;"/></a>
+<p style="margin:0;font-size:15px;line-height:1.6;max-width:320px;">A 360° school wellbeing consultancy, based in Indonesia.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;">
+<div style="font-size:13px;letter-spacing:0.12em;text-transform:uppercase;font-weight:600;color:#FCC208;">Programme</div>
+<a href="index.html#system" style="font-size:15px;color:rgba(255,255,255,0.82);" style-hover="color:#FCC208;">Our pillars</a>
+
+<a href="index.html#start" style="font-size:15px;color:rgba(255,255,255,0.82);" style-hover="color:#FCC208;">Book a school visit</a>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;">
+<div style="font-size:13px;letter-spacing:0.12em;text-transform:uppercase;font-weight:600;color:#FCC208;">Organisation</div>
+<a href="about.html" style="font-size:15px;color:rgba(255,255,255,0.82);" style-hover="color:#FCC208;">About us</a>
+<a href="partners.html" style="font-size:15px;color:rgba(255,255,255,0.82);" style-hover="color:#FCC208;">Our partners</a>
+<a href="events.html" style="font-size:15px;color:rgba(255,255,255,0.82);" style-hover="color:#FCC208;">Events</a>
+<a href="#top" style="font-size:15px;color:rgba(255,255,255,0.82);" style-hover="color:#FCC208;">Our community</a>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;">
+<div style="font-size:13px;letter-spacing:0.12em;text-transform:uppercase;font-weight:600;color:#FCC208;">Contact</div>
+<a href="mailto:hello@beewellindonesia.com" style="font-size:15px;color:rgba(255,255,255,0.82);overflow-wrap:anywhere;" style-hover="color:#FCC208;">hello@beewellindonesia.com</a>
+<a href="https://instagram.com/beewellindonesia" style="font-size:15px;color:rgba(255,255,255,0.82);" style-hover="color:#FCC208;">Instagram</a>
+LinkedIn
+</div>
+</div>
+<div style="max-width:1240px;margin:0 auto;padding:24px 32px 48px;border-top:1px solid rgba(255,255,255,0.16);font-size:14px;color:rgba(255,255,255,0.62);">© 2026 Bee Well Indonesia · Redesign concept</div>
+</footer>
+</div>
+</x-dc>
+</body>
+</html>
