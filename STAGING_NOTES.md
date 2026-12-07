@@ -18,3 +18,15 @@ Baseline: v4.2 stable. No reordering or wrapping of prototype sections.
 
 ## Before production
 Replace pending content and link URLs; check mobile/Desktop browser rendering; audit `support.js` runtime, security headers, and accessibility. Static checks alone do not guarantee production security.
+
+# BeeWell v4.4 — Client material REV 2026 (2026-12-07)
+
+Source: `BEE WELL WEB REV 2026-20261207T113907Z-1-001.zip`. Backup of v4.3 HTML kept outside the repo.
+
+- Home: "How we work" placeholder replaced with the Infinite Resources → Bee Well → School Well-being diagram (`assets/how-we-work.png`, white margins cropped).
+- About: CEO message "From The Heart of Bee Well" (Irma Nasution, CEO) and photo; Little Earth Guardians gallery (4 Wellington photos); "Who we work with" list replaced by the supplied logo set (Nafas, EST, Wellington College Independent School Jakarta, Erudio School of Art, BUNDA, UN Global Compact Network Indonesia).
+- Events: BeeCon 2026 poster; special guest line; ticket link now https://goers.co/beecon2026.
+- Partners: Programme partners = Magnaka Psikologi, Brawijaya Hospital & Clinic, BUNDA; Supporters: UNGC logo replaced by IGCN logo; partner story photo added.
+- Community: "What members get" photo (resized to 1800px).
+
+Still pending: WhatsApp group URL (Join the Hive), Home logo pack (folder in zip was empty), Partners page school logos.
